@@ -81,12 +81,6 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/audio/tas2562/TAS_FactoryApp:$(TARGET_COPY_OUT_VENDOR)/bin/TAS_FactoryApp
 endif
 
-# USB HAL
-PRODUCT_PACKAGES += \
-    android.hardware.usb-service.barbet
-PRODUCT_PACKAGES += \
-    android.hardware.usb.gadget-service.barbet
-
 # Vibrator HAL
 PRODUCT_PACKAGES += \
     android.hardware.vibrator-service.barbet
@@ -132,10 +126,6 @@ PRODUCT_COPY_FILES += \
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/thermal_info_config_$(PRODUCT_HARDWARE)_evt.json:$(TARGET_COPY_OUT_VENDOR)/etc/thermal_info_config_$(PRODUCT_HARDWARE)_evt.json \
     $(LOCAL_PATH)/thermal_info_config_$(PRODUCT_HARDWARE).json:$(TARGET_COPY_OUT_VENDOR)/etc/thermal_info_config_$(PRODUCT_HARDWARE).json
-
-# Audio effects
-PRODUCT_PACKAGES += \
-    libqcomvoiceprocessingdescriptors
 
 # Fingerprint HIDL
 include device/google/barbet/fingerprint.mk
